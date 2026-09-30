@@ -10,11 +10,17 @@ Alternatively, see my [https://scholar.google.com/citations?user=X_myU1YAAAAJ&am
 
 As is the norm in theoretical computer science, authors are ordered alphabetically by last name for most papers. Exceptions use star(s) to indicate first author(s).
 
-== 2026
+== 2027
 
 [https://arxiv.org/abs/2606.07205 Towards Tight Bounds for Streaming Attention]\n
 Justin Y. Chen, Ying Feng, Piotr Indyk, Michael Kapralov, Ekaterina Kochetkova, Boris Prokhorov\n
-/Preprint/
+/SODA 2027/
+
+== 2026
+
+Fast Diverse Nearest Neighbor Search\n
+Justin Y. Chen, Soham Nagawanshi, Shenghao Xie, Haike Xu, Alan Zhou, Samson Zhou\n
+/NeurIPS 2026/
 
 [https://arxiv.org/abs/2509.03734 How fast can you find a good hypothesis?]\n
 Anders Aamand, Maryam Aliakbarpour, Justin Y. Chen, Sandeep Silwal\n
@@ -54,7 +60,7 @@ Anders Aamand, Justin Y. Chen, Siddharth Gollapudi, Sandeep Silwal, Hao Wu\n
 == 2024
 
 [https://arxiv.org/abs/2406.03689 Evaluating the World Model Implicit in a Generative Model]\n
-Keyon Vafa\*, Justin Y. Chen, Jon Kleinberg, Sendhil Mullainathan, Ashesh Rambachan\n
+Keyon Vafa\*, Justin Y. Chen, Ashesh Rambachan, Jon Kleinberg, Sendhil Mullainathan\n
 /NeurIPS 2024/\n
 *Spotlight Award (top 3% of submitted papers)* \n {{<small>Featured in the <a href="https://www.wsj.com/tech/ai/how-ai-thinks-356969f8">Wall Street Journal</a> and <a href="https://www.quantamagazine.org/world-models-an-old-idea-in-ai-mount-a-comeback-20250902/">Quanta Magazine</a>.</small>}}
 
@@ -136,13 +142,13 @@ Justin Y. Chen\*, Edward Gan, Kexin Rong, Sahaana Suri, Peter Bailis\n
 == 2017
 
 [https://doi.org/10.5194/tc-11-1781-2017 Impact of MODIS sensor calibration updates on Greenland Ice Sheet surface reflectance and albedo trends]\n
-Kimberly A. Casey\*, Chris M. Polashenski, Justin Y. Chen, Mark Tedesco\n
+Kimberly A. Casey\*, Chris M. Polashenski, Justin Y. Chen, Marco Tedesco\n
 /The Cryosphere 2017/
 
 == 2015
 
 [https://doi.org/10.1002/2015GL065912 Neither dust nor black carbon causing apparent albedo decline in Greenland's dry snow zone: Implications for MODIS C5 surface reflectance]\n
-Chris Polashenski\*, Jack E. Dibb, Mark G. Flanner, Justin Y. Chen, Alexandra M. Lai, James J. Schauer, Martin M. Shafer, Mark Bergin\n
+Chris Polashenski\*, Jack E. Dibb, Mark G. Flanner, Justin Y. Chen, Zoe R. Courville, Alexandra M. Lai, James J. Schauer, Martin M. Shafer, Mark Bergin\n
 /Geophysical Research Letters 2015/
 
 == 2014
